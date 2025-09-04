@@ -1,0 +1,61 @@
+
+
+section{
+    background-image: url(img/bg2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+}
+
+
+
+/*card*/
+.card-container{
+	display: flex;
+	justify-content: center;
+}
+.card{
+	width: 300px;
+	height: 450px;
+	margin: 0 20px;
+}
+.card .face{
+	width: 300px;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.card .face.face1{
+	background-color: #ef476f;
+}
+.card .face.face2{
+	background-color: #06d6a0;
+}
+.card .face.face3{
+	background-color: #ffd166;
+}
+.card .face.top{
+	transform: translateY(100px);
+	z-index: 1;
+	position: relative;
+	transition: 0.4s;
+    height: 1000px;
+}
+.card .face.bottom{
+	background-color: #fff;
+	padding: 20px;
+	transform: translateY(-100px);
+	transition: 0.4s;
+}
+.card:hover .face.top{
+	transform: translate(0);
+}
+.card:hover .face.bottom{
+	transform: translate(0);
+}
+
+.card mb-3 {
+    height: 30px;
+}
